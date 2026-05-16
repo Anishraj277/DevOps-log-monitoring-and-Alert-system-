@@ -1,0 +1,21 @@
+server:
+  port: 4000
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/observeops
+  web:
+    mvc:
+      cors:
+        allowed-origins: "http://localhost:5000,http://localhost:3000"
+
+app:
+  jwt:
+    secret: "observeops-super-secret-jwt-key-2024-change-in-production-must-be-256-bits"
+    expiration-ms: 86400000
+
+logging:
+  level:
+    com.observeops: DEBUG
+    org.springframework.data.mongodb: DEBUG
