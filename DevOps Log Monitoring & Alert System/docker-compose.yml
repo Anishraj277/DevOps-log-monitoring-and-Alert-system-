@@ -16,7 +16,7 @@ services:
     ports:
       - "4000:4000"
     environment:
-      SPRING_DATA_MONGODB_URI: mongodb://mongodb:27017/observeops
+      SPRING_PROFILES_ACTIVE: docker
     depends_on:
       - mongodb
     restart: unless-stopped

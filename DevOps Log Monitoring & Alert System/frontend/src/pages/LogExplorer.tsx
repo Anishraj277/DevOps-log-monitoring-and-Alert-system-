@@ -139,7 +139,7 @@ export default function LogExplorer() {
             <tbody className="divide-y divide-white/5">
               {logs.map((log) => (
                 <tr key={log._id} className="hover:bg-white/5 transition-colors">
-                  <td className="px-6 py-3 text-slate-400 font-mono text-xs">{new Date(log.timestamp).toLocaleString()}</td>
+                  <td className="px-6 py-3 text-slate-400 font-mono text-xs">{new Date(log.createdAt || log.timestamp || Date.now()).toLocaleString()}</td>
                   <td className="px-6 py-3">
                     <span className={`px-2 py-1 rounded border text-[10px] font-bold ${getLevelStyle(log.level)}`}>
                       {log.level}

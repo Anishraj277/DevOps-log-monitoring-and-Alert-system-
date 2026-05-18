@@ -7,6 +7,7 @@ interface Toast {
   message: string;
   service: string;
   type: string;
+  severity?: string;
 }
 
 export default function ToastManager({ newAlert }: { newAlert: any }) {

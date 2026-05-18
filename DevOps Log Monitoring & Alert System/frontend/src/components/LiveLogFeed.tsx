@@ -36,7 +36,7 @@ export default function LiveLogFeed({ logs }: { logs: any[] }) {
               transition={{ duration: 0.5 }}
               className="py-1.5 border-b border-white/5 flex gap-3"
             >
-              <span className="text-slate-500 shrink-0">{new Date(log.timestamp).toLocaleTimeString()}</span>
+              <span className="text-slate-500 shrink-0">{new Date(log.createdAt || log.timestamp || Date.now()).toLocaleTimeString()}</span>
               <span className={`font-bold w-12 shrink-0 ${getLevelStyle(log.level)}`}>{log.level}</span>
               <span className="text-purple-300 w-32 shrink-0 truncate">{log.service}</span>
               <span className="text-slate-300 truncate">{log.message}</span>
